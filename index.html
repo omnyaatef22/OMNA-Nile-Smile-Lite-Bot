@@ -324,11 +324,11 @@ const T={
   hero:"background:radial-gradient(1200px 400px at 85% -10%,#BFE8E2 0,transparent 60%),#F7FCFB",
   motif:'<svg viewBox="0 0 400 260"><path d="M20 180 Q 110 70 200 150 T 380 120" fill="none" stroke="#0E8A7E" stroke-width="3" opacity=".35"/><path d="M20 210 Q 120 110 210 180 T 390 150" fill="none" stroke="#0E8A7E" stroke-width="2" opacity=".2"/><g transform="translate(240 40)" fill="none" stroke="#0E8A7E" stroke-width="5" stroke-linejoin="round"><path d="M10 20 C10 0 40 0 45 12 C50 0 80 0 80 20 C80 45 70 60 66 90 C63 104 55 104 53 90 L48 62 L42 62 L37 90 C35 104 27 104 24 90 C20 60 10 45 10 20Z" fill="#FFFFFF"/></g></svg>',
   extra:".panel{border-radius:22px}.btn{border-radius:999px}.tcard .kind i,.steps .n{border-radius:50%}"},
- "nile-smile-lite":{fonts:"Nunito:wght@400;600;700;800;900",display:"Nunito",body:"Nunito",
-  c:{bg:"#F2FAF7",surface:"#FFFFFF","surface-2":"#E3F4EE",ink:"#0C2E28",muted:"#557069",line:"#D3EAE2",accent:"#12A386","accent-ink":"#FFFFFF","accent-soft":"#DAF3EC",p:"#12A386",sun:"#FFB547"},
-  hero:"background:#FFFFFF",
-  motif:'<svg viewBox="0 0 400 260"><g fill="#12A386"><rect x="210" y="40" rx="22" width="170" height="54" opacity=".14"/><rect x="170" y="110" rx="22" width="190" height="54" opacity=".24"/><rect x="230" y="180" rx="22" width="150" height="54" opacity=".14"/></g><g fill="#12A386"><circle cx="250" cy="67" r="5"/><circle cx="268" cy="67" r="5"/><circle cx="286" cy="67" r="5"/></g></svg>',
-  extra:".panel{border-radius:26px}.btn{border-radius:999px}.phero h1{font-weight:900}"},
+ "nile-smile-lite":{fonts:"Nunito:wght@400;600;700;800;900&family=Baloo+Bhaijaan+2:wght@500;600;700",display:"Nunito",body:"Nunito",
+  c:{bg:"#FFF9F1",surface:"#FFFFFF","surface-2":"#FFF1E0",ink:"#1E2B3A",muted:"#62707F",line:"#F1E2CF",accent:"#12A386","accent-ink":"#FFFFFF","accent-soft":"#D9F4EC",p:"#12A386",sun:"#FFB547"},
+  hero:"background:#FFF9F1",
+  motif:'',
+  extra:".omotif{display:none!important}.panel{border-radius:28px;border-color:#F1E2CF;box-shadow:0 10px 30px -22px rgba(30,43,58,.35)}.btn{border-radius:999px}.tcard .kind i,.steps .n{border-radius:50%}"},
  "talabat-mini":{fonts:"Rubik:wght@400;500;600;700;800;900",display:"Rubik",body:"Rubik",
   c:{bg:"#FFF6EE",surface:"#FFFFFF","surface-2":"#FFE9D8",ink:"#2A1208",muted:"#7A5444",line:"#F3D7C2",accent:"#E0532F","accent-ink":"#FFFFFF","accent-soft":"#FFE1D3",p:"#E0532F",sun:"#FFB000"},
   hero:"background:#E0532F;color:#FFF7F0",
@@ -717,5 +717,152 @@ function mount(){ const hero=document.querySelector(".phero"); if(!hero||documen
 new MutationObserver(mount).observe(document.getElementById("app")||document.body,{childList:true,subtree:true}); mount();
 })();
 </script>
+<!-- omna-layer:start -->
+<script>
+/* Nile Smile Dental · Lite Bot — bespoke "friendly chat" identity. */
+(function(){
+if(typeof MODE==="undefined"||MODE!=="nile-smile-lite") return;
+const CSS=`
+.phero.lt{background:#FFF9F1;border-bottom:0;isolation:isolate;padding-bottom:20px}
+.phero.lt .wrap{display:block;padding-block:0}
+.lt .blob{position:absolute;border-radius:50%;filter:blur(40px);z-index:-1;pointer-events:none}
+.lt .blob.a{width:420px;height:420px;left:-120px;top:-80px;background:#CFF3E8}
+.lt .blob.b{width:360px;height:360px;right:-80px;top:120px;background:#FFE2B8}
+.lt .blob.c{width:300px;height:300px;left:40%;bottom:-120px;background:#FFD6E0;opacity:.7}
+.lt .dots{position:absolute;inset:0;z-index:-1;background-image:radial-gradient(#F1E2CF 1.6px,transparent 1.8px);background-size:22px 22px;opacity:.8;pointer-events:none}
+.lt .head{text-align:center;padding-top:56px;max-width:860px;margin:0 auto}
+.lt .hello{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 8px;border-radius:999px;background:#fff;box-shadow:0 8px 24px -14px rgba(30,43,58,.4);font-weight:800;color:#12A386}
+.lt .hello b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#12A386;color:#fff;font-size:1rem}
+.lt h1{margin-top:20px;font:900 clamp(2.6rem,6vw,4.6rem)/1.02 var(--f-display);letter-spacing:-.03em;color:#1E2B3A}
+.lt h1 .w{position:relative;display:inline-block;color:#12A386}
+.lt h1 .w svg{position:absolute;left:0;bottom:-.18em;width:100%;height:.3em}
+.lt h1 .ar{display:block;margin-top:22px;font:700 clamp(1.4rem,3vw,2rem)/1.3 "Baloo Bhaijaan 2",var(--f-display);color:#FF8A3D;letter-spacing:0}
+.lt .sub{margin:18px auto 0;font-size:1.15rem;color:#62707F;max-width:56ch}
+.lt .stage{display:grid;grid-template-columns:1fr 360px 1fr;gap:28px;align-items:center;margin-top:40px}
+.lt .stk{display:flex;flex-direction:column;gap:18px}
+.lt .stk.l{align-items:flex-end}.lt .stk.r{align-items:flex-start}
+.lt .sticker{max-width:250px;padding:16px 18px;border-radius:22px;background:#fff;box-shadow:0 14px 30px -18px rgba(30,43,58,.45);border:2px solid #fff;transition:transform .3s}
+.lt .sticker:hover{transform:rotate(0) scale(1.04)!important}
+.lt .sticker .e{font-size:1.6rem;line-height:1}
+.lt .sticker b{display:block;margin-top:8px;font-weight:900;font-size:1.05rem}
+.lt .sticker span{display:block;margin-top:4px;font-size:.88rem;color:#62707F}
+.lt .sticker:nth-child(1){transform:rotate(-4deg);background:#E6F8F2}
+.lt .sticker:nth-child(2){transform:rotate(3deg);background:#FFF0DA}
+.lt .sticker:nth-child(3){transform:rotate(-2deg);background:#FFE7EE}
+.lt .stk.r .sticker:nth-child(1){transform:rotate(4deg);background:#EAF1FF}
+.lt .stk.r .sticker:nth-child(2){transform:rotate(-3deg);background:#E6F8F2}
+.lt .stk.r .sticker:nth-child(3){transform:rotate(2deg);background:#FFF0DA}
+.lt .phone{position:relative;width:340px;height:640px;margin:0 auto;border-radius:48px;background:#1E2B3A;padding:12px;box-shadow:0 40px 70px -40px rgba(18,163,134,.7),0 20px 40px -30px rgba(30,43,58,.6)}
+.lt .phone::before{content:"";position:absolute;left:50%;top:18px;transform:translateX(-50%);width:96px;height:22px;border-radius:999px;background:#1E2B3A;z-index:3}
+.lt .screen{height:100%;border-radius:38px;overflow:hidden;display:flex;flex-direction:column;background:#ECE5DD url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cg fill='%23d9d0c5' fill-opacity='.45'%3E%3Ccircle cx='10' cy='10' r='2'/%3E%3Ccircle cx='40' cy='35' r='1.6'/%3E%3Cpath d='M30 8l3 3-3 3-3-3z'/%3E%3C/g%3E%3C/svg%3E")}
+.lt .bar{display:flex;align-items:center;gap:10px;padding:44px 16px 12px;background:#12A386;color:#fff}
+.lt .bar .av{width:38px;height:38px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:1.2rem}
+.lt .bar b{display:block;font-weight:800}.lt .bar small{font-size:.75rem;opacity:.9}
+.lt .msgs{flex:1;overflow:hidden;padding:14px 12px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px}
+.lt .bb{max-width:82%;padding:8px 11px 6px;border-radius:14px;font-size:.88rem;line-height:1.4;box-shadow:0 1px 0 rgba(0,0,0,.08);animation:ltPop .35s cubic-bezier(.2,1.4,.4,1)}
+.lt .bb small{display:block;text-align:end;font-size:.64rem;color:#8a9399;margin-top:2px}
+.lt .bb.me{align-self:flex-end;background:#DCF8C6;border-top-right-radius:4px}
+.lt .bb.bot{align-self:flex-start;background:#fff;border-top-left-radius:4px}
+.lt .bb.staff{align-self:flex-start;background:#FFF4D6;border-top-left-radius:4px}
+.lt .bb.staff i{display:block;font-style:normal;font-size:.7rem;font-weight:800;color:#C77700;margin-bottom:2px}
+.lt .bb .card{margin-top:6px;padding:8px 10px;border-radius:10px;background:#E6F8F2;border-left:4px solid #12A386;font-size:.8rem}
+.lt .bb .card b{display:block;color:#0B6E5B}
+.lt .typing{align-self:flex-start;display:flex;gap:4px;padding:10px 12px;border-radius:14px;background:#fff}
+.lt .typing i{width:7px;height:7px;border-radius:50%;background:#9aa5ad;animation:ltDot 1s infinite}
+.lt .typing i:nth-child(2){animation-delay:.15s}.lt .typing i:nth-child(3){animation-delay:.3s}
+@keyframes ltDot{30%{transform:translateY(-4px);background:#12A386}}
+@keyframes ltPop{from{opacity:0;transform:scale(.85) translateY(8px)}}
+.lt .inp{display:flex;gap:8px;padding:10px 12px 18px}
+.lt .inp span{flex:1;border-radius:999px;background:#fff;padding:9px 14px;font-size:.85rem;color:#9aa5ad}
+.lt .inp i{width:38px;height:38px;border-radius:50%;background:#12A386;display:grid;place-items:center;color:#fff;font-style:normal}
+.lt .cta{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:30px}
+.lt .cta a{padding:14px 24px;border-radius:999px;font-weight:800;text-decoration:none;transition:transform .2s}
+.lt .cta a:hover{transform:translateY(-2px) rotate(-1deg)}
+.lt .cta .main{background:#12A386;color:#fff;box-shadow:0 12px 0 -4px #0B6E5B}
+.lt .cta .alt{background:#fff;color:#1E2B3A;box-shadow:0 12px 0 -4px #F1E2CF}
+.lt .nums{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:26px}
+.lt .nums span{padding:8px 14px;border-radius:999px;background:#fff;font-weight:700;color:#62707F;box-shadow:0 6px 16px -12px rgba(30,43,58,.5)}
+.lt .nums b{color:#1E2B3A;font-weight:900}
+.lt .story{max-width:880px;margin:72px auto 30px}
+.lt .story h2{text-align:center;font:900 clamp(1.9rem,3.6vw,2.6rem)/1.1 var(--f-display);color:#1E2B3A}
+.lt .story h2 em{font-style:normal;color:#FF8A3D}
+.lt .thread{list-style:none;margin:30px 0 0;padding:0;display:flex;flex-direction:column;gap:14px}
+.lt .thread li{display:flex;gap:12px;align-items:flex-end;max-width:76%}
+.lt .thread li:nth-child(even){align-self:flex-end;flex-direction:row-reverse;text-align:right}
+.lt .thread .n{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font:900 1.1rem var(--f-display);color:#fff;background:#12A386}
+.lt .thread li:nth-child(2) .n{background:#FF8A3D}.lt .thread li:nth-child(3) .n{background:#E2557A}.lt .thread li:nth-child(4) .n{background:#5B7BE0}
+.lt .thread .tx{padding:14px 18px;border-radius:22px;background:#fff;box-shadow:0 10px 24px -18px rgba(30,43,58,.5)}
+.lt .thread li:nth-child(odd) .tx{border-bottom-left-radius:6px}.lt .thread li:nth-child(even) .tx{border-bottom-right-radius:6px}
+.lt .thread b{display:block;font-weight:900;font-size:1.05rem}
+.lt .thread span{display:block;margin-top:4px;color:#62707F}
+/* rest of page */
+.t-nile-smile-lite section.band{background:#FFF9F1!important}
+.t-nile-smile-lite section.band:nth-of-type(odd){background:#FFFFFF!important}
+.t-nile-smile-lite .sechead h2{font-weight:900}
+.t-nile-smile-lite .eyebrow{color:#FF8A3D;font-weight:700}
+.t-nile-smile-lite .tab{border-radius:999px;font-weight:700}
+.t-nile-smile-lite .tab[aria-selected=true]{background:#12A386;border-color:#12A386;color:#fff}
+.t-nile-smile-lite .dm-phone{border-color:#1E2B3A;border-radius:34px}
+.t-nile-smile-lite .dm-phone .dm-msgs{background:#ECE5DD}
+.t-nile-smile-lite .dm-b.me{background:#DCF8C6}
+@media (max-width:1060px){.lt .stage{grid-template-columns:1fr}.lt .stk{flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:stretch!important}.lt .stk.l{order:2}.lt .stk.r{order:3}.lt .sticker{max-width:220px}}
+@media (max-width:560px){.lt .phone{width:300px;height:580px}.lt .thread li{max-width:100%}.lt .sticker{max-width:100%;transform:none!important}}
+`;
+const st=document.createElement("style"); st.textContent=CSS; document.head.appendChild(st);
+
+const SCRIPT=[
+ ["me","Hi! Are you open on Friday?"],
+ ["bot","Hi 😊 We're open Saturday to Thursday, 10:00 to 21:00. Closed on Friday."],
+ ["me","احجز تنظيف بكرة الساعة 5"],
+ ["bot","تم الحجز ✅",'<div class="card"><b>Cleaning · tomorrow · 17:00</b>600 EGP · Nile Smile Dental, Heliopolis</div>'],
+ ["me","My tooth hurts a lot since yesterday 😣"],
+ ["bot","I'm sorry! I've alerted our team. A dentist will reply here shortly."],
+ ["staff","Please come in today at 6 pm, we'll take care of it.","","Dr. Mona · via /reply"]];
+let timer; const sleep2=ms=>new Promise(r=>{timer=setTimeout(r,ms)});
+const t=()=>{const d=new Date();return String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0")};
+async function play(box){
+  const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  while(document.body.contains(box)){
+    box.innerHTML="";
+    for(const [who,txt,extra,lab] of SCRIPT){
+      if(!document.body.contains(box)) return;
+      if(who!=="me"&&!reduce){ box.insertAdjacentHTML("beforeend",'<div class="typing"><i></i><i></i><i></i></div>'); await sleep2(1100); box.querySelector(".typing")?.remove(); }
+      box.insertAdjacentHTML("beforeend",`<div class="bb ${who}" dir="auto">${lab?`<i>${esc(lab)}</i>`:""}${esc(txt)}${extra||""}<small>${t()}${who==="me"?" ✓✓":""}</small></div>`);
+      while(box.scrollHeight>box.clientHeight+2&&box.children.length>1) box.firstElementChild.remove();
+      if(reduce) continue; await sleep2(who==="me"?900:1500);
+    }
+    if(reduce) return; await sleep2(3500);
+  }
+}
+function build(){
+  const h=document.querySelector(".phero"); if(!h||h.dataset.lt) return;
+  const p=P.find(x=>x.slug===MODE); const wfs=(typeof DATA!=="undefined"&&DATA?.projects?.[p.folder])||[];
+  const nodes=wfs.flatMap(w=>w.nodes.filter(n=>n.t!=="stickyNote"));
+  const ai=nodes.filter(n=>CAT(n.t)==="ai").length, trig=nodes.filter(n=>CAT(n.t)==="trigger"&&n.t!=="respondToWebhook").length;
+  h.dataset.lt="1"; h.classList.add("lt");
+  const S=(e,b,s)=>`<div class="sticker"><div class="e">${e}</div><b>${b}</b><span>${s}</span></div>`;
+  h.innerHTML=`<div class="omotif" hidden></div><div class="blob a"></div><div class="blob b"></div><div class="blob c"></div><div class="dots"></div>
+  <div class="wrap"><div class="head">
+    <span class="hello"><b>🦷</b>Nile Smile Dental · Lite Bot</span>
+    <h1>Hi! I'm the clinic's <span class="w">friendly<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M2 12 Q 25 2, 50 12 T 100 12 T 150 12 T 198 12" fill="none" stroke="#FFB547" stroke-width="5" stroke-linecap="round"/></svg></span> assistant.<span class="ar" lang="ar">أهلاً! أنا مساعد العيادة على واتساب</span></h1>
+    <p class="sub">One AI agent on WhatsApp and Telegram that answers from the clinic's own documents, books appointments by the rules, and calls a human when it should.</p>
+  </div>
+  <div class="stage">
+    <div class="stk l">${S("📚","Answers from clinic docs","Hours, prices, address: straight from the clinic's knowledge base.")}${S("🗓️","Books by the rules","Checks service, day and hours before saving the appointment.")}${S("🌍","Arabic & English","Patients write the way they talk.")}</div>
+    <div class="phone" aria-hidden="true"><div class="screen"><div class="bar"><div class="av">🦷</div><div><b>Nile Smile Dental</b><small>online · replies instantly</small></div></div><div class="msgs"></div><div class="inp"><span>Message</span><i>➤</i></div></div></div>
+    <div class="stk r">${S("🙋‍♀️","Staff reply with /reply","Tickets reach the staff group; one command answers the patient.")}${S("⏰","Nothing waits too long","Every 30 minutes open tickets are checked and staff reminded.")}${S("🤖","One AI agent with tools","Gemini and Groq decide which tool fits each message.")}</div>
+  </div>
+  <div class="cta"><a class="main" href="#demo">Chat with the clinic 💬</a><a class="alt" href="#workflows">See the workflows</a></div>
+  <div class="nums"><span><b>${wfs.length||"—"}</b> workflows</span><span><b>${nodes.length||"—"}</b> nodes</span><span><b>${trig||"—"}</b> triggers</span><span><b>${ai||"—"}</b> AI nodes</span></div>
+  <div class="story"><h2>How a chat goes, <em>step by step</em></h2><ol class="thread">${p.steps.map((s,i)=>`<li><span class="n">${i+1}</span><div class="tx"><b>${esc(s[0])}</b><span>${esc(s[1])}</span></div></li>`).join("")}</ol></div>
+  </div>`;
+  play(h.querySelector(".msgs"));
+  const ws=document.getElementById("wfTabs"); if(ws) ws.closest("section").id="workflows";
+}
+new MutationObserver(build).observe(document.getElementById("app")||document.body,{childList:true,subtree:true}); build();
+})();
+</script>
+
+<!-- omna-layer:end -->
 </body>
 </html>
